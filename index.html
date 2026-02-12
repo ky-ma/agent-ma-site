@@ -21,7 +21,6 @@
         <a href="#problem">Problem</a>
         <a href="#platform">Platform</a>
         <a href="#results">Results</a>
-        <a href="#architecture">Architecture</a>
         <a href="#contact">Contact</a>
       </div>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
@@ -129,9 +128,9 @@
         <div class="capability-text">
           <h3>Every interaction is observable</h3>
           <p>
-            Full activity logging on every prompt and response. OpenTelemetry distributed
-            tracing across services. Prometheus metrics for dashboarding. Know exactly
-            what's being asked, by whom, and what it costs — in real time.
+            Full activity logging on every question and response. Real-time dashboards
+            for usage and cost tracking. Know exactly what's being asked, by whom,
+            and what it costs — as it happens.
           </p>
           <p>
             30-day retention with automated pruning. Exportable for compliance.
@@ -139,11 +138,11 @@
           </p>
         </div>
         <div class="capability-visual">
-          <div class="label">Observability Stack</div>
-          <div class="line"><span class="accent">LOGS</span> <span class="dim">—</span> <span class="highlight">Every prompt, response, tool call</span></div>
-          <div class="line"><span class="accent">TRACES</span> <span class="dim">—</span> <span class="highlight">OpenTelemetry end-to-end</span></div>
-          <div class="line"><span class="accent">METRICS</span> <span class="dim">—</span> <span class="highlight">Prometheus + Grafana dashboards</span></div>
-          <div class="line"><span class="accent">AUDIT</span> <span class="dim">—</span> <span class="highlight">30-day retention, exportable</span></div>
+          <div class="label">What You See</div>
+          <div class="line"><span class="accent">LOGS</span> <span class="dim">—</span> <span class="highlight">Every question asked, every answer given</span></div>
+          <div class="line"><span class="accent">TRACES</span> <span class="dim">—</span> <span class="highlight">Follow any request end-to-end</span></div>
+          <div class="line"><span class="accent">DASHBOARDS</span> <span class="dim">—</span> <span class="highlight">Usage, costs, and trends in real time</span></div>
+          <div class="line"><span class="accent">AUDIT</span> <span class="dim">—</span> <span class="highlight">30-day history, exportable for compliance</span></div>
         </div>
       </div>
 
@@ -157,15 +156,15 @@
             and team coordination via message queues.
           </p>
           <p>
-            Skills are composable, installable via JSON config, and run in isolated
-            contexts. Build your own or use the growing library.
+            New capabilities can be added without code changes. Build your own
+            or use the growing library.
           </p>
         </div>
         <div class="capability-visual">
-          <div class="label">Installed Skills</div>
-          <div class="line"><span class="accent">SEARCH</span> <span class="dim">—</span> <span class="highlight">25+ marketplace search + travel planning</span></div>
-          <div class="line"><span class="accent">LEARNING</span> <span class="dim">—</span> <span class="highlight">Observes patterns, improves over time</span></div>
-          <div class="line"><span class="accent">MESSAGING</span> <span class="dim">—</span> <span class="highlight">Team coordination via RabbitMQ</span></div>
+          <div class="label">Built-in Capabilities</div>
+          <div class="line"><span class="accent">SEARCH</span> <span class="dim">—</span> <span class="highlight">25+ marketplaces, travel, vendors</span></div>
+          <div class="line"><span class="accent">LEARNING</span> <span class="dim">—</span> <span class="highlight">Gets smarter with every interaction</span></div>
+          <div class="line"><span class="accent">TEAMWORK</span> <span class="dim">—</span> <span class="highlight">Coordinate across people and agents</span></div>
           <div class="line"><span class="accent">CUSTOM</span> <span class="dim">—</span> <span class="highlight">Your tools, your workflows, your data</span></div>
         </div>
       </div>
@@ -174,9 +173,9 @@
         <div class="capability-text">
           <h3>Security and access control built in</h3>
           <p>
-            Role-based access control. Session-based auth with API token support.
-            Encrypted storage. Rate limiting per tenant. Every interaction runs
-            through authenticated, audited channels — no data leaves without a trace.
+            Every user gets their own permissions. Every interaction is authenticated
+            and logged. Encrypted storage. Rate limiting per person. No data leaves
+            without a trace.
           </p>
           <p>
             Deploy on your infrastructure. Your data never touches a third-party
@@ -184,11 +183,11 @@
           </p>
         </div>
         <div class="capability-visual">
-          <div class="label">Security Model</div>
-          <div class="line"><span class="accent">AUTH</span> <span class="dim">—</span> <span class="highlight">Sessions + API tokens + RBAC</span></div>
-          <div class="line"><span class="accent">ISOLATION</span> <span class="dim">—</span> <span class="highlight">Per-tenant, per-session boundaries</span></div>
-          <div class="line"><span class="accent">DEPLOY</span> <span class="dim">—</span> <span class="highlight">Your Kubernetes cluster, your data</span></div>
-          <div class="line"><span class="accent">ENCRYPT</span> <span class="dim">—</span> <span class="highlight">At rest + in transit, Vault-managed</span></div>
+          <div class="label">How Your Data Stays Safe</div>
+          <div class="line"><span class="accent">ACCESS</span> <span class="dim">—</span> <span class="highlight">Role-based permissions per user</span></div>
+          <div class="line"><span class="accent">ISOLATION</span> <span class="dim">—</span> <span class="highlight">Each team member's data stays separate</span></div>
+          <div class="line"><span class="accent">HOSTING</span> <span class="dim">—</span> <span class="highlight">Runs on your servers, not ours</span></div>
+          <div class="line"><span class="accent">ENCRYPTION</span> <span class="dim">—</span> <span class="highlight">Protected at rest and in transit</span></div>
         </div>
       </div>
     </div>
@@ -220,75 +219,6 @@
         <div class="roi-card">
           <div class="roi-number">3</div>
           <div class="roi-label">Channels — web, mobile, API — one deployment</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Architecture -->
-  <section class="section section-dark" id="architecture">
-    <div class="container">
-      <div class="section-label">Under the Hood</div>
-      <h2 class="section-title">Built for production, not demos.</h2>
-      <p class="section-intro">
-        Agent Ma runs on Kubernetes with the same infrastructure patterns used in
-        enterprise environments — because that's where it came from.
-      </p>
-
-      <div class="stack-grid">
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </div>
-          <div>
-            <h4>Kubernetes-native</h4>
-            <p>Multi-replica Helm deployment with rolling updates. Scales horizontally. Runs on any K8s cluster — cloud or bare metal.</p>
-          </div>
-        </div>
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
-          </div>
-          <div>
-            <h4>PostgreSQL persistence</h4>
-            <p>Users, sessions, activity logs, and message routing backed by PostgreSQL 17. Persistent volumes survive pod restarts and upgrades.</p>
-          </div>
-        </div>
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-          </div>
-          <div>
-            <h4>OpenTelemetry + Prometheus</h4>
-            <p>Distributed tracing on every request. Prometheus metrics for real-time dashboards. Know what's happening, not what you hope is happening.</p>
-          </div>
-        </div>
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-          </div>
-          <div>
-            <h4>RabbitMQ coordination</h4>
-            <p>Quorum queues for reliable cross-agent messaging. Team coordination, incident response, and workflow automation over a managed message bus.</p>
-          </div>
-        </div>
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-          </div>
-          <div>
-            <h4>Self-hosted by design</h4>
-            <p>Runs on your infrastructure. Secrets in Vault. No data leaves your network unless you want it to. You own the deployment, the data, and the audit trail.</p>
-          </div>
-        </div>
-        <div class="stack-item">
-          <div class="stack-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
-          </div>
-          <div>
-            <h4>Continuous learning</h4>
-            <p>The agent observes usage patterns and builds instincts over time. It gets better at your workflows the more your team uses it — without sending data anywhere.</p>
-          </div>
         </div>
       </div>
     </div>
