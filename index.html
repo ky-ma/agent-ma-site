@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Ma — AI Operations Platform</title>
+  <meta name="description" content="Agent Ma gives your team a managed AI operations gateway — access Claude from web, mobile, or API with full observability, security, and team coordination built in.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Agent Ma <span class="brand-mark">AI Ops</span></a>
+      <div class="nav-links">
+        <a href="#problem">Problem</a>
+        <a href="#platform">Platform</a>
+        <a href="#results">Results</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"><canvas id="hero-canvas"></canvas></div>
+    <div class="hero-content">
+      <div class="product-badge">AI Operations Platform</div>
+      <h1 class="hero-title">
+        Your team gets AI.<br>
+        <span class="hero-accent">You keep control.</span>
+      </h1>
+      <p class="hero-sub">
+        Agent Ma is a managed AI gateway that gives every team member access to
+        Claude — from browser, phone, or API — while giving you complete visibility
+        into what's being asked, what it costs, and what it produces.
+      </p>
+      <div class="hero-cta">
+        <a href="#platform" class="btn btn-primary">See the Platform</a>
+        <a href="#contact" class="btn btn-outline">Talk to Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="section" id="problem">
+    <div class="container">
+      <div class="section-label">The Problem</div>
+      <h2 class="section-title">AI without guardrails is a liability.</h2>
+      <p class="section-intro">
+        Your people are already using AI. The question is whether you have visibility
+        into what they're asking, what data they're sharing, and what it's costing you.
+      </p>
+
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="num">01</div>
+          <h3>Shadow AI is everywhere</h3>
+          <p>
+            Employees paste proprietary data into free-tier AI tools with zero audit trail.
+            You have no visibility into what's being shared, no way to enforce policies,
+            and no record of what was generated.
+          </p>
+        </div>
+        <div class="problem-card">
+          <div class="num">02</div>
+          <h3>Per-seat licensing doesn't scale</h3>
+          <p>
+            Enterprise AI subscriptions charge per seat regardless of usage. Half the
+            licenses sit idle while power users hit rate limits. You're paying for access,
+            not value.
+          </p>
+        </div>
+        <div class="problem-card">
+          <div class="num">03</div>
+          <h3>No operational intelligence</h3>
+          <p>
+            When AI is just a chatbot, there's no telemetry. You can't measure ROI,
+            identify bottlenecks, or understand which teams are getting value and which
+            aren't. You're flying blind.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform / Capabilities -->
+  <section class="section section-dark" id="platform">
+    <div class="container">
+      <div class="section-label">The Platform</div>
+      <h2 class="section-title">One gateway. Every channel. Full visibility.</h2>
+      <p class="section-intro">
+        Agent Ma sits between your team and AI — providing access through every channel
+        they already use, with the observability and controls your business requires.
+      </p>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Access from anywhere</h3>
+          <p>
+            Web dashboard for deep work. Telegram for quick questions from your phone.
+            REST API for automation. Your team uses whichever channel fits the moment —
+            same AI, same context, same session continuity.
+          </p>
+          <p>
+            No new apps to install. No training required. If someone can send a message,
+            they can use Agent Ma.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Channels</div>
+          <div class="line"><span class="accent">WEB</span> <span class="dim">—</span> <span class="highlight">Full dashboard + interactive terminal</span></div>
+          <div class="line"><span class="accent">TELEGRAM</span> <span class="dim">—</span> <span class="highlight">Mobile chat with session memory</span></div>
+          <div class="line"><span class="accent">REST API</span> <span class="dim">—</span> <span class="highlight">Programmatic access + webhooks</span></div>
+          <div class="line"><span class="accent">WEBSOCKET</span> <span class="dim">—</span> <span class="highlight">Real-time streaming for live output</span></div>
+        </div>
+      </div>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Every interaction is observable</h3>
+          <p>
+            Full activity logging on every prompt and response. OpenTelemetry distributed
+            tracing across services. Prometheus metrics for dashboarding. Know exactly
+            what's being asked, by whom, and what it costs — in real time.
+          </p>
+          <p>
+            30-day retention with automated pruning. Exportable for compliance.
+            Your audit trail, not a vendor's.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Observability Stack</div>
+          <div class="line"><span class="accent">LOGS</span> <span class="dim">—</span> <span class="highlight">Every prompt, response, tool call</span></div>
+          <div class="line"><span class="accent">TRACES</span> <span class="dim">—</span> <span class="highlight">OpenTelemetry end-to-end</span></div>
+          <div class="line"><span class="accent">METRICS</span> <span class="dim">—</span> <span class="highlight">Prometheus + Grafana dashboards</span></div>
+          <div class="line"><span class="accent">AUDIT</span> <span class="dim">—</span> <span class="highlight">30-day retention, exportable</span></div>
+        </div>
+      </div>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Skills that actually do work</h3>
+          <p>
+            Agent Ma isn't just a chatbot — it's an agent platform. Install skills that
+            connect AI to your real business operations: product search across 25+
+            marketplaces, route planning, vendor comparison, document extraction,
+            and team coordination via message queues.
+          </p>
+          <p>
+            Skills are composable, installable via JSON config, and run in isolated
+            contexts. Build your own or use the growing library.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Installed Skills</div>
+          <div class="line"><span class="accent">SEARCH</span> <span class="dim">—</span> <span class="highlight">25+ marketplace search + travel planning</span></div>
+          <div class="line"><span class="accent">LEARNING</span> <span class="dim">—</span> <span class="highlight">Observes patterns, improves over time</span></div>
+          <div class="line"><span class="accent">MESSAGING</span> <span class="dim">—</span> <span class="highlight">Team coordination via RabbitMQ</span></div>
+          <div class="line"><span class="accent">CUSTOM</span> <span class="dim">—</span> <span class="highlight">Your tools, your workflows, your data</span></div>
+        </div>
+      </div>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Security and access control built in</h3>
+          <p>
+            Role-based access control. Session-based auth with API token support.
+            Encrypted storage. Rate limiting per tenant. Every interaction runs
+            through authenticated, audited channels — no data leaves without a trace.
+          </p>
+          <p>
+            Deploy on your infrastructure. Your data never touches a third-party
+            platform you don't control.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Security Model</div>
+          <div class="line"><span class="accent">AUTH</span> <span class="dim">—</span> <span class="highlight">Sessions + API tokens + RBAC</span></div>
+          <div class="line"><span class="accent">ISOLATION</span> <span class="dim">—</span> <span class="highlight">Per-tenant, per-session boundaries</span></div>
+          <div class="line"><span class="accent">DEPLOY</span> <span class="dim">—</span> <span class="highlight">Your Kubernetes cluster, your data</span></div>
+          <div class="line"><span class="accent">ENCRYPT</span> <span class="dim">—</span> <span class="highlight">At rest + in transit, Vault-managed</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section class="section" id="results">
+    <div class="container">
+      <div class="section-label">Results</div>
+      <h2 class="section-title">What changes when AI has guardrails.</h2>
+      <p class="section-intro">
+        When every AI interaction is observable and every capability is managed,
+        the numbers speak for themselves.
+      </p>
+
+      <div class="roi-grid">
+        <div class="roi-card">
+          <div class="roi-number">70%</div>
+          <div class="roi-label">Reduction in support ticket volume with AI agents</div>
+        </div>
+        <div class="roi-card">
+          <div class="roi-number">4-5 hrs</div>
+          <div class="roi-label">Saved daily per team on manual query resolution</div>
+        </div>
+        <div class="roi-card">
+          <div class="roi-number">100%</div>
+          <div class="roi-label">Audit coverage on every prompt, response, and tool call</div>
+        </div>
+        <div class="roi-card">
+          <div class="roi-number">3</div>
+          <div class="roi-label">Channels — web, mobile, API — one deployment</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture -->
+  <section class="section section-dark" id="architecture">
+    <div class="container">
+      <div class="section-label">Under the Hood</div>
+      <h2 class="section-title">Built for production, not demos.</h2>
+      <p class="section-intro">
+        Agent Ma runs on Kubernetes with the same infrastructure patterns used in
+        enterprise environments — because that's where it came from.
+      </p>
+
+      <div class="stack-grid">
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div>
+            <h4>Kubernetes-native</h4>
+            <p>Multi-replica Helm deployment with rolling updates. Scales horizontally. Runs on any K8s cluster — cloud or bare metal.</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+          </div>
+          <div>
+            <h4>PostgreSQL persistence</h4>
+            <p>Users, sessions, activity logs, and message routing backed by PostgreSQL 17. Persistent volumes survive pod restarts and upgrades.</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div>
+            <h4>OpenTelemetry + Prometheus</h4>
+            <p>Distributed tracing on every request. Prometheus metrics for real-time dashboards. Know what's happening, not what you hope is happening.</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <div>
+            <h4>RabbitMQ coordination</h4>
+            <p>Quorum queues for reliable cross-agent messaging. Team coordination, incident response, and workflow automation over a managed message bus.</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          </div>
+          <div>
+            <h4>Self-hosted by design</h4>
+            <p>Runs on your infrastructure. Secrets in Vault. No data leaves your network unless you want it to. You own the deployment, the data, and the audit trail.</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <div>
+            <h4>Continuous learning</h4>
+            <p>The agent observes usage patterns and builds instincts over time. It gets better at your workflows the more your team uses it — without sending data anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-section">
+        <div class="section-label">Get Started</div>
+        <h2>Stop guessing what your team does with AI.</h2>
+        <p>
+          Agent Ma gives you the visibility and control to make AI a managed
+          capability — not a shadow risk. Let's talk about your environment.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:" class="btn btn-primary" id="contact-email" style="display:none;">Get in Touch</a>
+          <a href="https://www.gqma.org" class="btn btn-outline">About GQMA</a>
+        </div>
+        <noscript>
+          <p style="color: var(--text-dim); font-style: italic; margin-top: 20px;">Enable JavaScript to see contact details.</p>
+        </noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Agent Ma</span>
+        <span class="footer-copy">&copy; 2026 GQMA</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
