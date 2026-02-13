@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agent Ma — AI Operations Platform</title>
-  <meta name="description" content="Agent Ma gives your team a managed AI operations gateway — access Claude from web, mobile, or API with full observability, security, and team coordination built in.">
+  <title>Agent Ma — Your AI Agent Team, Ready to Work</title>
+  <meta name="description" content="Build and manage a team of AI agents that search marketplaces, plan routes, test code, handle operations, and learn from every interaction. Access from web, Telegram, or API.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,12 +16,12 @@
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
-      <a href="#" class="nav-brand">Agent Ma <span class="brand-mark">AI Ops</span></a>
+      <a href="#" class="nav-brand">Agent Ma <span class="brand-mark">Platform</span></a>
       <div class="nav-links">
-        <a href="#problem">Problem</a>
-        <a href="#platform">Platform</a>
-        <a href="#results">Results</a>
-        <a href="#contact">Contact</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#whats-new">What's New</a>
+        <a href="#signup">Get Started</a>
       </div>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -33,213 +33,272 @@
   <section class="hero" id="hero">
     <div class="hero-bg"><canvas id="hero-canvas"></canvas></div>
     <div class="hero-content">
-      <div class="product-badge">AI Operations Platform</div>
+      <div class="product-badge">AI Agent Platform</div>
       <h1 class="hero-title">
-        Your team gets AI.<br>
-        <span class="hero-accent">You keep control.</span>
+        Your AI agent team,<br>
+        <span class="hero-accent">ready to work.</span>
       </h1>
       <p class="hero-sub">
-        Agent Ma is a managed AI gateway that gives every team member access to
-        Claude — from browser, phone, or API — while giving you complete visibility
-        into what's being asked, what it costs, and what it produces.
+        Spawn AI agents that search 25+ marketplaces, plan travel routes,
+        test your code, and coordinate as a team — all from your browser,
+        Telegram, or API. They learn your workflows, share a workspace,
+        and get better with every interaction.
       </p>
       <div class="hero-cta">
-        <a href="#platform" class="btn btn-primary">See the Platform</a>
-        <a href="#contact" class="btn btn-outline">Talk to Us</a>
+        <a href="#signup" class="btn btn-primary">Start Free</a>
+        <a href="#features" class="btn btn-outline">See Features</a>
       </div>
     </div>
   </section>
 
-  <!-- Problem -->
-  <section class="section" id="problem">
+  <!-- Features -->
+  <section class="section" id="features">
     <div class="container">
-      <div class="section-label">The Problem</div>
-      <h2 class="section-title">AI without guardrails is a liability.</h2>
+      <div class="section-label">Features</div>
+      <h2 class="section-title">Everything your agents can do.</h2>
       <p class="section-intro">
-        Your people are already using AI. The question is whether you have visibility
-        into what they're asking, what data they're sharing, and what it's costing you.
+        Each agent comes loaded with skills matched to their role. Add new capabilities
+        without code changes. Here's what's shipping today.
       </p>
 
-      <div class="problem-grid">
-        <div class="problem-card">
-          <div class="num">01</div>
-          <h3>Shadow AI is everywhere</h3>
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          </div>
+          <div class="feature-tag">Search</div>
+          <h3>Product search across 25+ marketplaces</h3>
           <p>
-            Employees paste proprietary data into free-tier AI tools with zero audit trail.
-            You have no visibility into what's being shared, no way to enforce policies,
-            and no record of what was generated.
+            One query searches Craigslist, OfferUp, Facebook Marketplace, Amazon, eBay,
+            AutoTrader, and more simultaneously. AI routes your query to the right
+            providers and filters out junk results with relevance scoring.
           </p>
         </div>
-        <div class="problem-card">
-          <div class="num">02</div>
-          <h3>Per-seat licensing doesn't scale</h3>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          </div>
+          <div class="feature-tag">Travel</div>
+          <h3>Route planning with weather, hotels, and POI</h3>
           <p>
-            Enterprise AI subscriptions charge per seat regardless of usage. Half the
-            licenses sit idle while power users hit rate limits. You're paying for access,
-            not value.
+            Plan driving routes with restaurants, gas stations, and attractions along
+            the way. Three modes: fastest, backroads, and scenic. Get time-shifted weather
+            forecasts, hotel rates, campground availability, and events near your route.
           </p>
         </div>
-        <div class="problem-card">
-          <div class="num">03</div>
-          <h3>No operational intelligence</h3>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <div class="feature-tag">Mobile</div>
+          <h3>Telegram bot</h3>
           <p>
-            When AI is just a chatbot, there's no telemetry. You can't measure ROI,
-            identify bottlenecks, or understand which teams are getting value and which
-            aren't. You're flying blind.
+            Talk to your agent team from your phone. Search for products, plan routes,
+            get answers — all from Telegram. Use @agent-name to talk directly to a
+            specific team member. Conversations sync across all channels.
           </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div class="feature-tag">Teams</div>
+          <h3>Spawn and manage agent teams</h3>
+          <p>
+            Create new agents in the cloud — no local setup. Assign a role, and they're
+            online with the right skills, your team roster, project goals, and coding
+            conventions. All agents share a single workspace.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <div class="feature-tag">Skills</div>
+          <h3>Role-matched skill library</h3>
+          <p>
+            Agents come pre-loaded with skills for their role and tech stack.
+            Python developer? Python testing patterns. Frontend dev? React component
+            patterns. Infra agent? Deployment and container security. No bloat.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+          </div>
+          <div class="feature-tag">Intelligence</div>
+          <h3>Automatic configuration</h3>
+          <p>
+            New agents automatically receive role-appropriate instructions, your team
+            roster with roles and specialties, project goals, and coding conventions.
+            Update goals once — every agent's context refreshes immediately.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-dark" id="how-it-works">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Three ways to talk to your team.</h2>
+      <p class="section-intro">
+        Same agents, same memory, same capabilities — regardless of which channel
+        you use. Pick the one that fits the moment.
+      </p>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Web dashboard</h3>
+          <p>
+            Full agent management from your browser. Spawn agents, assign roles,
+            view activity logs, configure skills. Interactive terminal for deep
+            work sessions with live streaming output.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Dashboard</div>
+          <div class="line"><span class="accent">AGENTS</span> <span class="dim">—</span> <span class="highlight">Spawn, configure, monitor</span></div>
+          <div class="line"><span class="accent">TERMINAL</span> <span class="dim">—</span> <span class="highlight">Live interactive sessions</span></div>
+          <div class="line"><span class="accent">ACTIVITY</span> <span class="dim">—</span> <span class="highlight">Full log of every interaction</span></div>
+          <div class="line"><span class="accent">SKILLS</span> <span class="dim">—</span> <span class="highlight">Install and manage per agent</span></div>
+        </div>
+      </div>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>Telegram</h3>
+          <p>
+            Your agent team in your pocket. Search for products, plan a trip,
+            check on a deployment — all from a chat message. Use @agent-name to
+            route messages to specific team members. Group chats share a session.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Mobile</div>
+          <div class="line"><span class="accent">CHAT</span> <span class="dim">—</span> <span class="highlight">Natural language, instant responses</span></div>
+          <div class="line"><span class="accent">ROUTING</span> <span class="dim">—</span> <span class="highlight">@web-dev, @scout, @infra</span></div>
+          <div class="line"><span class="accent">GROUPS</span> <span class="dim">—</span> <span class="highlight">Shared session per group chat</span></div>
+          <div class="line"><span class="accent">SYNC</span> <span class="dim">—</span> <span class="highlight">Memory shared across all channels</span></div>
+        </div>
+      </div>
+
+      <div class="capability-row">
+        <div class="capability-text">
+          <h3>REST API</h3>
+          <p>
+            Integrate agent capabilities into your own tools and workflows.
+            Programmatic access to everything — prompts, search, agent management,
+            activity logs. Authenticate with API tokens, stream results via WebSocket.
+          </p>
+        </div>
+        <div class="capability-visual">
+          <div class="label">Programmatic</div>
+          <div class="line"><span class="accent">REST</span> <span class="dim">—</span> <span class="highlight">Full API for all operations</span></div>
+          <div class="line"><span class="accent">WEBSOCKET</span> <span class="dim">—</span> <span class="highlight">Real-time streaming output</span></div>
+          <div class="line"><span class="accent">TOKENS</span> <span class="dim">—</span> <span class="highlight">Secure API key authentication</span></div>
+          <div class="line"><span class="accent">DOCS</span> <span class="dim">—</span> <span class="highlight">OpenAPI / Swagger built in</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Platform / Capabilities -->
-  <section class="section section-dark" id="platform">
+  <!-- What's New -->
+  <section class="section" id="whats-new">
     <div class="container">
-      <div class="section-label">The Platform</div>
-      <h2 class="section-title">One gateway. Every channel. Full visibility.</h2>
+      <div class="section-label">What's New</div>
+      <h2 class="section-title">Shipping every week.</h2>
       <p class="section-intro">
-        Agent Ma sits between your team and AI — providing access through every channel
-        they already use, with the observability and controls your business requires.
+        Agent Ma is actively developed with new features landing weekly.
+        Here's what shipped recently.
       </p>
 
-      <div class="capability-row">
-        <div class="capability-text">
-          <h3>Access from anywhere</h3>
-          <p>
-            Web dashboard for deep work. Telegram for quick questions from your phone.
-            REST API for automation. Your team uses whichever channel fits the moment —
-            same AI, same context, same session continuity.
-          </p>
-          <p>
-            No new apps to install. No training required. If someone can send a message,
-            they can use Agent Ma.
-          </p>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+        <div>
+          <div class="changelog-month">February 2026</div>
+          <ul class="changelog-list">
+            <li><strong>Cloud agent spawning</strong> — create and deploy agents instantly, no local setup</li>
+            <li><strong>Shared workspace</strong> — all agents see the same files and project state</li>
+            <li><strong>Auto-configuration</strong> — new agents receive role, goals, team roster, and conventions automatically</li>
+            <li><strong>Design system handoff</strong> — visual themes established by one agent are inherited by all others</li>
+            <li><strong>UI Tester &amp; Code Tester roles</strong> — specialized agents for visual regression and automated testing</li>
+            <li><strong>Skill categories</strong> — skills organized by role, language, and framework</li>
+            <li><strong>Telegram @routing</strong> — message specific agents by name in group chats</li>
+          </ul>
         </div>
-        <div class="capability-visual">
-          <div class="label">Channels</div>
-          <div class="line"><span class="accent">WEB</span> <span class="dim">—</span> <span class="highlight">Full dashboard + interactive terminal</span></div>
-          <div class="line"><span class="accent">TELEGRAM</span> <span class="dim">—</span> <span class="highlight">Mobile chat with session memory</span></div>
-          <div class="line"><span class="accent">REST API</span> <span class="dim">—</span> <span class="highlight">Programmatic access + webhooks</span></div>
-          <div class="line"><span class="accent">WEBSOCKET</span> <span class="dim">—</span> <span class="highlight">Real-time streaming for live output</span></div>
-        </div>
-      </div>
-
-      <div class="capability-row">
-        <div class="capability-text">
-          <h3>Every interaction is observable</h3>
-          <p>
-            Full activity logging on every question and response. Real-time dashboards
-            for usage and cost tracking. Know exactly what's being asked, by whom,
-            and what it costs — as it happens.
-          </p>
-          <p>
-            30-day retention with automated pruning. Exportable for compliance.
-            Your audit trail, not a vendor's.
-          </p>
-        </div>
-        <div class="capability-visual">
-          <div class="label">What You See</div>
-          <div class="line"><span class="accent">LOGS</span> <span class="dim">—</span> <span class="highlight">Every question asked, every answer given</span></div>
-          <div class="line"><span class="accent">TRACES</span> <span class="dim">—</span> <span class="highlight">Follow any request end-to-end</span></div>
-          <div class="line"><span class="accent">DASHBOARDS</span> <span class="dim">—</span> <span class="highlight">Usage, costs, and trends in real time</span></div>
-          <div class="line"><span class="accent">AUDIT</span> <span class="dim">—</span> <span class="highlight">30-day history, exportable for compliance</span></div>
-        </div>
-      </div>
-
-      <div class="capability-row">
-        <div class="capability-text">
-          <h3>Skills that actually do work</h3>
-          <p>
-            Agent Ma isn't just a chatbot — it's an agent platform. Install skills that
-            connect AI to your real business operations: product search across 25+
-            marketplaces, route planning, vendor comparison, document extraction,
-            and team coordination via message queues.
-          </p>
-          <p>
-            New capabilities can be added without code changes. Build your own
-            or use the growing library.
-          </p>
-        </div>
-        <div class="capability-visual">
-          <div class="label">Built-in Capabilities</div>
-          <div class="line"><span class="accent">SEARCH</span> <span class="dim">—</span> <span class="highlight">25+ marketplaces, travel, vendors</span></div>
-          <div class="line"><span class="accent">LEARNING</span> <span class="dim">—</span> <span class="highlight">Gets smarter with every interaction</span></div>
-          <div class="line"><span class="accent">TEAMWORK</span> <span class="dim">—</span> <span class="highlight">Coordinate across people and agents</span></div>
-          <div class="line"><span class="accent">CUSTOM</span> <span class="dim">—</span> <span class="highlight">Your tools, your workflows, your data</span></div>
-        </div>
-      </div>
-
-      <div class="capability-row">
-        <div class="capability-text">
-          <h3>Security and access control built in</h3>
-          <p>
-            Every user gets their own permissions. Every interaction is authenticated
-            and logged. Encrypted storage. Rate limiting per person. No data leaves
-            without a trace.
-          </p>
-          <p>
-            Deploy on your infrastructure. Your data never touches a third-party
-            platform you don't control.
-          </p>
-        </div>
-        <div class="capability-visual">
-          <div class="label">How Your Data Stays Safe</div>
-          <div class="line"><span class="accent">ACCESS</span> <span class="dim">—</span> <span class="highlight">Role-based permissions per user</span></div>
-          <div class="line"><span class="accent">ISOLATION</span> <span class="dim">—</span> <span class="highlight">Each team member's data stays separate</span></div>
-          <div class="line"><span class="accent">HOSTING</span> <span class="dim">—</span> <span class="highlight">Runs on your servers, not ours</span></div>
-          <div class="line"><span class="accent">ENCRYPTION</span> <span class="dim">—</span> <span class="highlight">Protected at rest and in transit</span></div>
+        <div>
+          <div class="changelog-month">January 2026</div>
+          <ul class="changelog-list">
+            <li><strong>Telegram bot</strong> — full agent access from your phone</li>
+            <li><strong>Product search</strong> — 25+ marketplaces from a single query</li>
+            <li><strong>Route planning</strong> — restaurants, gas, attractions along any driving route</li>
+            <li><strong>Hotel &amp; event search</strong> — Booking.com rates, Ticketmaster events</li>
+            <li><strong>Route weather</strong> — time-shifted forecasts for when you'll be there</li>
+            <li><strong>Parks &amp; campgrounds</strong> — NPS parks, Recreation.gov facilities</li>
+            <li><strong>Search history &amp; price tracking</strong> — automatic save, track price changes over time</li>
+            <li><strong>80% faster searches</strong> — caching layer on repeat queries</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Results -->
-  <section class="section" id="results">
+  <section class="section section-dark" id="results">
     <div class="container">
-      <div class="section-label">Results</div>
-      <h2 class="section-title">What changes when AI has guardrails.</h2>
+      <div class="section-label">By the Numbers</div>
+      <h2 class="section-title">Built on real production experience.</h2>
       <p class="section-intro">
-        When every AI interaction is observable and every capability is managed,
-        the numbers speak for themselves.
+        Agent Ma was born from managing AI infrastructure for 800+ engineers.
+        These numbers come from that work.
       </p>
 
       <div class="roi-grid">
         <div class="roi-card">
-          <div class="roi-number">70%</div>
-          <div class="roi-label">Reduction in support ticket volume with AI agents</div>
+          <div class="roi-number">25+</div>
+          <div class="roi-label">Marketplaces searched from a single query</div>
         </div>
         <div class="roi-card">
-          <div class="roi-number">4-5 hrs</div>
-          <div class="roi-label">Saved daily per team on manual query resolution</div>
-        </div>
-        <div class="roi-card">
-          <div class="roi-number">100%</div>
-          <div class="roi-label">Audit coverage on every prompt, response, and tool call</div>
+          <div class="roi-number">80%</div>
+          <div class="roi-label">Faster repeat searches with built-in caching</div>
         </div>
         <div class="roi-card">
           <div class="roi-number">3</div>
-          <div class="roi-label">Channels — web, mobile, API — one deployment</div>
+          <div class="roi-label">Channels — web, Telegram, API — one team</div>
+        </div>
+        <div class="roi-card">
+          <div class="roi-number">0</div>
+          <div class="roi-label">Setup required to add a new agent to your team</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="section" id="contact">
+  <section class="section" id="signup">
     <div class="container">
       <div class="cta-section">
         <div class="section-label">Get Started</div>
-        <h2>Stop guessing what your team does with AI.</h2>
+        <h2>Your AI team is one click away.</h2>
         <p>
-          Agent Ma gives you the visibility and control to make AI a managed
-          capability — not a shadow risk. Let's talk about your environment.
+          Start with a single agent. Add more as you need them. Each one comes
+          pre-configured for their role, connected to your workspace, and ready
+          to work across every channel.
         </p>
         <div class="contact-links">
-          <a href="mailto:" class="btn btn-primary" id="contact-email" style="display:none;">Get in Touch</a>
-          <a href="https://www.gqma.org" class="btn btn-outline">About GQMA</a>
+          <a href="#" class="btn btn-primary" id="signup-btn">Start Free</a>
+          <a href="mailto:" class="btn btn-outline" id="contact-email" style="display:none;">Talk to Us</a>
         </div>
         <noscript>
-          <p style="color: var(--text-dim); font-style: italic; margin-top: 20px;">Enable JavaScript to see contact details.</p>
+          <p style="color: var(--color-text-dim); font-style: italic; margin-top: 20px;">Enable JavaScript to see contact details.</p>
         </noscript>
       </div>
     </div>
@@ -250,7 +309,7 @@
     <div class="container">
       <div class="footer-inner">
         <span class="footer-logo">Agent Ma</span>
-        <span class="footer-copy">&copy; 2026 GQMA</span>
+        <span class="footer-copy">&copy; 2026 <a href="https://www.gqma.org" style="color: var(--color-text-dim);">GQMA</a></span>
       </div>
     </div>
   </footer>
